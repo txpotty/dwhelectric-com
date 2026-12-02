@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://dwhelectric.com/sitemap.xml
